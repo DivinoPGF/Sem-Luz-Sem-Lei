@@ -1,0 +1,12 @@
+{
+  "name": "Sem Luz, Sem Lei: Cerrado",
+  "short_name": "Sem Luz Sem Lei",
+  "description": "BRASA GAMES — Nova Goiara, a Cidade dos Ipês.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#17120d",
+  "theme_color": "#17120d",
+  "icons": [{"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

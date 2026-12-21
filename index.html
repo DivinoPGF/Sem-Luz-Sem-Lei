@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#17120d" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <title>SEM LUZ, SEM LEI: CERRADO — BRASA GAMES</title>
+    <script type="module" crossorigin src="./assets/index-BYe6s86o.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three-vnfKqLSK.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-CAZ5EWKC.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game"></canvas>
+
+      <div id="title-screen" class="overlay">
+        <div class="title-inner">
+          <p class="studio">BRASA GAMES</p>
+          <h1>
+            <span>SEM LUZ,</span>
+            <span>SEM LEI</span>
+          </h1>
+          <p class="subtitle">CERRADO</p>
+          <p class="place">Nova Goiara — A Cidade dos Ipês</p>
+          <p class="epigraph">Nós não criamos mapas. Criamos lugares onde histórias podem acontecer.</p>
+          <button id="btn-start" type="button">Entrar em Vila Aurora</button>
+          <p class="hint">WASD mover · Shift correr · Espaço pular · Mouse câmera · E interagir · ESC pausar<br>TOQUE: joystick para andar · arraste o lado direito para olhar</p>
+        </div>
+      </div>
+
+      <div id="pause-screen" class="overlay hidden">
+        <div class="pause-inner">
+          <p class="studio">BRASA GAMES</p>
+          <h2>PAUSADO</h2>
+          <p class="place">Vila Aurora · Nova Goiara</p>
+          <button id="btn-resume" type="button">Continuar</button>
+        </div>
+      </div>
+
+      <div id="hud" class="hidden">
+        <div id="location-toast"></div>
+        <div id="mission-tracker">
+          <p class="mission-kicker">MISSÃO</p>
+          <p id="mission-title"></p>
+          <p id="mission-objective"></p>
+        </div>
+        <div id="radio-widget">
+          <div class="radio-head">
+            <span class="radio-dot"></span>
+            <span>RÁDIO NOVA GOIARA FM 98.7</span>
+          </div>
+          <p id="radio-line"></p>
+        </div>
+        <div id="thermo">
+          <div class="thermo-label">TERMÔMETRO</div>
+          <div class="thermo-track"><div id="thermo-fill"></div></div>
+          <div id="thermo-state">Cotidiano</div>
+        </div>
+        <div id="interact-prompt" class="hidden"><span>E</span> <em id="interact-label"></em></div>
+        <div id="item-toast" class="hidden"></div>
+      </div>
+
+      <div id="dialogue" class="hidden">
+        <div class="dialogue-card">
+          <p id="dialogue-speaker"></p>
+          <p id="dialogue-text"></p>
+          <p class="dialogue-hint">E / clique — continuar</p>
+        </div>
+      </div>
+
+      <div id="touch-controls" aria-label="Controles de toque">
+        <div id="touch-stick" class="touch-stick"><div id="touch-stick-knob"></div></div>
+        <div class="touch-actions">
+          <button id="touch-interact" class="touch-action touch-interact" aria-label="Interagir">E</button>
+          <button id="touch-jump" class="touch-action touch-jump" aria-label="Pular">↑</button>
+          <button id="touch-run" class="touch-action touch-run" aria-label="Correr">CORRER</button>
+        </div>
+        <div class="touch-look-hint">DESLIZE PARA OLHAR</div>
+      </div>
+      <div id="blackout-flash"></div>
+    </div>
+    <script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));</script>
+  </body>
+</html>
